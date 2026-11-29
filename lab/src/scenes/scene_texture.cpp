@@ -450,7 +450,7 @@ void TextureScene::CreateSamplers()
 
 // ===== [텍스처-⑦] 루트 시그니처: 가방 칸 3개 =====
 //   칸 0: 테이블 -> SRV 카드 1장 (t0)     칸 1: 테이블 -> 샘플러 카드 1장 (s0)     칸 2: 루트 상수 8개 (b0)
-// 텍스처(SRV)는 루트 상수나 루트 CBV 처럼 가방에 직접 못 넣어요. 꼭 디스크립터 테이블(장면 4의 방법 C)로 넘겨요.
+// 텍스처(SRV)는 루트 상수나 루트 CBV 처럼 가방에 직접 못 넣어요. 꼭 디스크립터 테이블(장면 3의 방법 C)로 넘겨요.
 void TextureScene::CreateRootSig()
 {
     D3D12_DESCRIPTOR_RANGE srvRange{};
@@ -714,7 +714,7 @@ void TextureScene::PanelSampler()
     ImGui::Text("지금 쓰는 샘플러 카드: 샘플러 주소록 #%u (18장 중)", SamplerIndex());
     AboutHelp("샘플러 카드 18장(필터 3 x 주소 3 x 밉 켬/끔 2)을 처음에 다 만들어 두고, 버튼을 누르면 \"몇 번 카드를 쓸지\"만 바꿔요.\n"
               "카드 번호 = (밉 켬이면 9) + 필터 x 3 + 주소.\n"
-              "카드를 매번 새로 만들지 않는 이유: 그리는 중인 GPU 가 아직 옛 카드를 읽고 있을 수 있어서 (장면 4 프레임 세트와 같은 문제).");
+              "카드를 매번 새로 만들지 않는 이유: 그리는 중인 GPU 가 아직 옛 카드를 읽고 있을 수 있어서 (장면 3 프레임 세트와 같은 문제).");
 }
 
 void TextureScene::PanelTexture()
