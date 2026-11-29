@@ -69,7 +69,7 @@ VSOut TexQuadVS(QuadVertex v)
     return o;
 }
 
-// 바닥 보기: 화면을 덮는 큰 삼각형 하나 (장면 3과 같은 방법, 정점 버퍼 없음)
+// 바닥 보기: 화면을 덮는 큰 삼각형 하나 (장면 2와 같은 방법, 정점 버퍼 없음)
 VSOut TexVS(uint id : SV_VertexID)
 {
     float2 p = float2(-1.0, -1.0);
